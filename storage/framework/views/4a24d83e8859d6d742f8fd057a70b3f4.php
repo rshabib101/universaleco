@@ -153,6 +153,7 @@
                         <div class="row g-3">
                             <?php
                                 $colors = [
+                                    'main_color' => ['label' => 'Main Color', 'default' => $edit_data->primary_color ?? '#0d6efd'],
                                     'primary_color' => ['label' => 'Primary Color', 'default' => '#0d6efd'],
                                     'secodery_color' => ['label' => 'Secondary Color', 'default' => '#198754'],
                                     'footer_color' => ['label' => 'Footer Color', 'default' => '#222222'],
@@ -321,4 +322,4 @@
     });
 </script>
 <?php $__env->stopSection(); ?>
-<?php echo $__env->make('backEnd.layouts.master', array_diff_key(get_defined_vars(), ['__data' => 1, '__path' => 1]))->render(); ?><?php /**PATH F:\laragon\www\Z Enterpsirse\zenterprise\resources\views/backEnd/settings/edit.blade.php ENDPATH**/ ?>
+<?php echo $__env->make('backEnd.layouts.master', array_diff_key(get_defined_vars(), ['__data' => 1, '__path' => 1]))->render(); ?><?php /**PATH F:\laragon\www\MummySo\universaleco\resources\views/backEnd/settings/edit.blade.php ENDPATH**/ ?>

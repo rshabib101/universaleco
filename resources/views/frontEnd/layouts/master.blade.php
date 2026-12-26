@@ -135,7 +135,32 @@
         </script>
 
 
+        @php
+            $mainColor = $generalsetting->main_color ?? $generalsetting->primary_color ?? '#0d6efd';
+        @endphp
         <style>
+            .menu-area,
+            li.cat_bar > a {
+                background: {{ $mainColor }} !important;
+                background-color: {{ $mainColor }} !important;
+            }
+            .product_item .order-btn,
+            .product_item .order-btn-link,
+            .product_item .pro_btn button,
+            .pro_btn button {
+                background: {{ $mainColor }} !important;
+                background-color: {{ $mainColor }} !important;
+                border-color: {{ $mainColor }} !important;
+            }
+            .product_item .order-btn:hover,
+            .product_item .order-btn-link:hover,
+            .product_item .pro_btn button:hover,
+            .pro_btn button:hover {
+                background: {{ $mainColor }} !important;
+                background-color: {{ $mainColor }} !important;
+                border-color: {{ $mainColor }} !important;
+                opacity: 0.9;
+            }
             .whatsapp-float {
                 position: fixed;
                 bottom: 20px; /* Adjust vertical position */

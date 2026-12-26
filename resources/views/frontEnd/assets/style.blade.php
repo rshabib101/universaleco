@@ -302,7 +302,7 @@ body {
         width:100%;
         height:40px;
         padding:8px 12px;
-        background:#d32f2f;
+        background:{{$generalsetting->main_color ?? $generalsetting->primary_color}};
         color:#fff !important;
         border-radius:4px;
         font-size:14px;
@@ -314,8 +314,9 @@ body {
     }
     .product_item .order-btn:hover,
     .product_item .order-btn-link:hover{
-        background:#b71c1c;
-        border-color:#b71c1c;
+        background:{{$generalsetting->main_color ?? $generalsetting->primary_color}};
+        border-color:{{$generalsetting->main_color ?? $generalsetting->primary_color}};
+        opacity:0.9;
         color:#fff !important;
     }
 
@@ -351,7 +352,7 @@ body {
     .product_item .pro_btn button{
         width:100%;
         border-radius:4px;
-        background: {{$generalsetting->primary_color}};
+        background: {{$generalsetting->main_color ?? $generalsetting->primary_color}};
     }
 /*==== COMMON CSS START ====*/
 @font-face {
@@ -1035,7 +1036,7 @@ li.Newsletter i {
 }
 
 .menu-area {
-    background: {{$generalsetting->primary_color}};
+    background: {{$generalsetting->main_color ?? $generalsetting->primary_color}};
     border-top: 1px solid #ddd;
     border-bottom: 1px solid #ddd;
 }
@@ -3390,7 +3391,7 @@ section.product-inner {
     grid-gap: 4px;
 }
 .pro_btn button {
-    background: {{$generalsetting->primary_color}};
+    background: {{$generalsetting->main_color ?? $generalsetting->primary_color}};
     color: #fff;
     width: 60%;
     padding: 6px 0px;
@@ -3424,7 +3425,8 @@ section.product-inner {
 }
 
 .pro_btn button:hover {
-    background: #1b6ab0;
+    background: {{$generalsetting->main_color ?? $generalsetting->primary_color}};
+    opacity: 0.9;
 }
 
 .pro_price del {
@@ -3542,7 +3544,7 @@ li.cat_bar>a {
     width: 100%;
     height: 50px;
     font-size: 15px;
-    background-color: {{$generalsetting->primary_color}};
+    background-color: {{$generalsetting->main_color ?? $generalsetting->primary_color}};
     margin-left: 0 !important;
     justify-content: space-between;
     align-items: center;
